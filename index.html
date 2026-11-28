@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Zihan Xu | Applied Mathematics &amp; Scientific Machine Learning</title>
-    <meta name="description" content="Zihan Xu is a Ph.D. candidate in Applied Mathematics at UC Merced developing statistics-informed machine-learning surrogate models for stochastic dynamical systems.">
+    <meta name="description" content="Zihan Xu is a Ph.D. candidate in Applied Mathematics at UC Merced developing the statistics-informed neural network (SINN), a machine-learning-based surrogate model for stochastic dynamical systems.">
     <meta name="author" content="Zihan Xu">
     <meta name="theme-color" content="#fbfaf7">
     <meta property="og:type" content="website">
@@ -35,11 +35,12 @@
             <p class="position">Ph.D. Candidate in Applied Mathematics<br>University of California, Merced</p>
             <p class="seeking">Seeking postdoctoral or research scientist opportunities in mathematical oncology.</p>
             <p>
-              I develop the statistics-informed neural network (SINN), a machine-learning-based
-              surrogate model for stochastic dynamical systems. SINN learns and generates stochastic
-              trajectories by matching the statistical properties of sample data. My broader interests
-              include scientific machine learning, uncertainty quantification, bioinformatics,
-              and mathematical oncology.
+              I develop Statistics-Informed Neural Networks (SINNs), recurrent neural-network
+              surrogates that learn and generate stochastic time trajectories by matching ensemble
+              statistics, without requiring trajectory-wise correspondence. My research interests
+              span stochastic modeling, scientific machine learning, data-driven surrogate modeling,
+              multiscale and hybrid simulation, and uncertainty quantification, with growing interests
+              in bioinformatics and mathematical oncology.
             </p>
             <p class="meta">Advisor: <a href="https://sites.ucmerced.edu/ckim103/">Prof. Changho Kim</a> &middot; Expected graduation: May 2027</p>
             <nav class="links" aria-label="Profile links">
@@ -47,7 +48,7 @@
               <a href="https://github.com/Zihan-Xu527">GitHub</a>
               <a href="https://orcid.org/0009-0004-4022-599X">ORCID</a>
               <a href="https://appliedmath.ucmerced.edu/content/zihan-xu">UC Merced profile</a>
-              <a href="assets/Zihan_Xu_CV.pdf">CV</a>
+              <a href="assets/Zihan_Xu_CV.pdf">CV (PDF)</a>
             </nav>
           </div>
         </div>
@@ -56,11 +57,12 @@
       <section aria-labelledby="news-heading">
         <h2 id="news-heading">News</h2>
         <ul class="dated-list">
-          <li><time datetime="2026-11">Nov. 2026</time><span>First-author manuscript <em>Learning and Generating Time Trajectories of Multidimensional Stochastic Processes</em> is under review and available on <a href="https://arxiv.org/abs/2611.17711">arXiv</a>.</span></li>
-          <li><time datetime="2026-11">Nov. 2026</time><span>Presented the SINN architecture comparison study at SIAM MDS26 in Salt Lake City.</span></li>
-          <li><time datetime="2026-10">Oct. 2026</time><span>Presented the SINN architecture comparison study at SIAM NCC26 at UC Davis.</span></li>
+          <li><time datetime="2026-11">Nov. 2026</time><span>Presented <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks</em> at SIAM MDS26 in Salt Lake City. <a href="assets/SINN-backbone-comparison-poster.pdf">Poster (PDF)</a></span></li>
+          <li><time datetime="2026-10">Oct. 2026</time><span>Presented <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks</em> at SIAM NCC26, UC Davis.</span></li>
+          <li><time datetime="2026-10">Oct. 2026</time><span>Completed <em>Cancer Genomics and Precision Oncology</em> through Harvard Medical School HMX.</span></li>
+          <li><time datetime="2026">Fall 2026</time><span>Received a SIAM Travel Award and a UC Merced Graduate Division Travel Fellowship.</span></li>
+          <li><time datetime="2026">2026</time><span>Our manuscript, <em>Learning and Generating Time Trajectories of Multidimensional Stochastic Processes</em>, has been submitted and is under review. <a href="https://arxiv.org/abs/2611.17711">arXiv:2611.17711</a>.</span></li>
           <li><time datetime="2026">2026</time><span>Invited to present at the 2027 SIAM Conference on Computational Science and Engineering.</span></li>
-          <li><time datetime="2025-06">Summer 2025</time><span>Joined Lawrence Berkeley National Laboratory as a research intern in the Applied Mathematics and Computational Research Division.</span></li>
         </ul>
       </section>
 
@@ -69,38 +71,49 @@
         <div class="entry-list">
           <article>
             <h3>Statistics-informed neural networks for multidimensional stochastic processes</h3>
-            <p>Developing recurrent neural-network surrogates that learn and generate stochastic trajectories by matching marginal, cross-variable, temporal, and conditional statistics.</p>
-            <p class="note">First-author manuscript under review; <a href="https://arxiv.org/abs/2611.17711">arXiv:2611.17711</a>.</p>
-          </article>
-          <article>
-            <h3>Stochastic dynamical systems with a slowly varying parameter</h3>
-            <p>Extending SINN through a branch–trunk architecture to reproduce distributions, time correlations, and parameter-conditioned statistics in quasi-stationary systems.</p>
-            <p class="note">Upcoming invited talk at SIAM CSE27.</p>
+            <p>Developing recurrent neural-network surrogates trained through ensemble statistics. Incorporating marginal and cross-variable statistics extends SINN to multidimensional stochastic processes without requiring trajectory-wise correspondence.</p>
+            <p class="note">Graduate Student Researcher, UC Merced &middot; Fall 2022–present. First-author manuscript under review, 2026.</p>
           </article>
           <article>
             <h3>SINN architecture comparison</h3>
-            <p>Comparing LSTM, GRU, Transformer, and Mamba architectures for statistics-informed neural networks and stochastic trajectory generation.</p>
-            <p class="note">Manuscript in preparation; presented at SIAM NCC26 and SIAM MDS26.</p>
+            <p>Conducting a comparison of LSTM, GRU, Transformer, and Mamba architectures for Statistics-Informed Neural Networks. Manuscript in preparation.</p>
+            <p class="note">Presented at SIAM NCC26, UC Davis, October 2026, and SIAM MDS26, Salt Lake City, November 2026. <a href="assets/SINN-backbone-comparison-poster.pdf">Poster (NCC26 / MDS26, PDF)</a></p>
+          </article>
+          <article>
+            <h3>Stochastic dynamical systems with a slowly varying parameter</h3>
+            <p>Extending SINN to stochastic systems with slowly varying parameters using a branch–trunk recurrent architecture to reproduce parameter-dependent stochastic trajectories.</p>
+            <p class="note">Ongoing work &middot; Invited CSE27 talk.</p>
           </article>
           <article>
             <h3>Hybrid simulation at Lawrence Berkeley National Laboratory</h3>
-            <p>Embedded SINN as a neural surrogate for the fast stochastic component of a two-way coupled particle–continuum simulation and integrated generated trajectories into the multiscale workflow.</p>
+            <p>Embedded SINN as a neural surrogate for the fast stochastic component of a two-way coupled particle–continuum hybrid simulation. Worked on integrating generated stochastic trajectories into the multiscale workflow for computationally efficient simulation.</p>
+            <p class="note">Research Intern, Applied Mathematics and Computational Research Division &middot; Summer 2025. Mentor: <a href="https://ccse.lbl.gov/people/nonaka/index.html">Dr. Andy Nonaka</a>.</p>
+          </article>
+          <article>
+            <h3>Collaborative research projects</h3>
+            <p>Contributed to DOE's <em>Machine-Learning-Based Surrogate Modeling for Stochastic Multiscale Simulation Methodology</em> (DE-SC0024240) and NSF's <em>LEAPS-MPS: Stochastic Particle-Continuum Hybrid Simulation Method for Model Heterogeneous Catalysts under Reaction Conditions</em> (CHE-2213368).</p>
           </article>
         </div>
       </section>
 
       <section aria-labelledby="publications-heading">
-        <h2 id="publications-heading">Manuscripts</h2>
+        <h2 id="publications-heading">Manuscript Under Review</h2>
         <ol class="publication-list">
           <li>
-            <a href="https://arxiv.org/abs/2611.17711"><strong>Learning and Generating Time Trajectories of Multidimensional Stochastic Processes.</strong></a><br>
+            <strong>Learning and Generating Time Trajectories of Multidimensional Stochastic Processes.</strong><br>
             <strong>Zihan Xu</strong>, <a href="https://sites.ucmerced.edu/ckim103/">Changho Kim</a>, <a href="https://ccse.lbl.gov/people/nonaka/index.html">Andy J. Nonaka</a>, and <a href="https://profiles.lbl.gov/148958-yuanran-zhu">Yuanran Zhu</a>.<br>
-            <span class="note">Under review, 2026. <a href="https://arxiv.org/abs/2611.17711">arXiv:2611.17711</a>.</span>
+            <span class="note">Under review, 2026.</span> <a href="https://arxiv.org/abs/2611.17711">arXiv:2611.17711</a>.
           </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="preparation-heading">
+        <h2 id="preparation-heading">Manuscript in Preparation</h2>
+        <ol class="publication-list">
           <li>
             <strong>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks.</strong><br>
-            <strong>Zihan Xu</strong>, <a href="https://sites.ucmerced.edu/ckim103/">Changho Kim</a>, Roummel F. Marcia, <a href="https://ccse.lbl.gov/people/nonaka/index.html">Andy J. Nonaka</a>, and <a href="https://profiles.lbl.gov/148958-yuanran-zhu">Yuanran Zhu</a>.<br>
-            <span class="note">Manuscript in preparation; presented as a poster at SIAM NCC26 and SIAM MDS26.</span>
+            <strong>Zihan Xu</strong>, <a href="https://sites.ucmerced.edu/ckim103/">Changho Kim</a>, <a href="https://faculty.ucmerced.edu/rmarcia/">Roummel F. Marcia</a>, <a href="https://ccse.lbl.gov/people/nonaka/index.html">Andy J. Nonaka</a>, and <a href="https://profiles.lbl.gov/148958-yuanran-zhu">Yuanran Zhu</a>.<br>
+            <span class="note">Manuscript in preparation.</span> <a href="assets/SINN-backbone-comparison-poster.pdf">Poster (NCC26 / MDS26, PDF)</a>.
           </li>
         </ol>
       </section>
@@ -108,14 +121,12 @@
       <section aria-labelledby="presentations-heading">
         <h2 id="presentations-heading">Selected Presentations</h2>
         <ul class="presentation-list">
-          <li><strong>SIAM CSE27</strong>, Pittsburgh, PA, Feb. 2027. Invited talk: <em>Learning Time Trajectories of a Stochastic Dynamical System with a Slowly Varying Parameter.</em></li>
-          <li><strong>SIAM MDS26</strong>, Salt Lake City, UT, Nov. 2026. Poster: <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks.</em></li>
-          <li><strong>SIAM NCC26</strong>, University of California, Davis, Oct. 2026. Poster: <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks.</em></li>
-          <li><strong>SIAM NCC25</strong>, Lawrence Berkeley National Laboratory, Oct. 2025. Poster: <em>Learning Kinetic Monte Carlo Using Statistics-Informed Neural Network.</em></li>
-          <li><strong>SIAM CSE25</strong>, Fort Worth, TX, Mar. 2025. Invited talk: <em>Learning Kinetic Monte Carlo Using Statistics-Informed Neural Network.</em></li>
+          <li><strong>SIAM CSE27</strong>, Pittsburgh, PA, Feb. 2027. Invited talk (upcoming): <em>Learning Time Trajectories of a Stochastic Dynamical System with a Slowly Varying Parameter.</em></li>
+          <li><strong>SIAM MDS26</strong>, Salt Lake City, UT, Nov. 2026. Poster: <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks.</em> <a href="assets/SINN-backbone-comparison-poster.pdf">Poster (PDF)</a></li>
+          <li><strong>SIAM NCC26</strong>, UC Davis, Davis, CA, Oct. 2026. Poster: <em>Comparing LSTM, GRU, Transformer, and Mamba for Statistics-Informed Neural Networks.</em> <a href="assets/SINN-backbone-comparison-poster.pdf">Poster (PDF)</a></li>
+          <li><strong>SIAM NCC25</strong>, Lawrence Berkeley National Laboratory, Berkeley, CA, Oct. 2025. Poster: <em>Learning Kinetic Monte Carlo Using Statistics-Informed Neural Network.</em></li>
+          <li><strong>SIAM CSE25</strong>, Fort Worth, TX, Mar. 2025. Invited talk in the minisymposium <em>Machine Learning with Applications in Chemical and Materials Sciences</em>: <em>Learning Kinetic Monte Carlo Using Statistics-Informed Neural Network.</em></li>
           <li><strong>SIAM MDS24</strong>, Atlanta, GA, Oct. 2024. Poster: <em>Extending Statistics-Informed Neural Network to Multidimensional Stochastic Processes.</em></li>
-          <li><strong>SIAM NCC24</strong>, Merced, CA, Oct. 2024. Poster: <em>Extending Statistics-Informed Neural Network to Multidimensional Stochastic Processes.</em></li>
-          <li><strong>SIAM AN24</strong>, Spokane, WA, July 2024. Poster: <em>Extending Statistics-Informed Neural Network to Multidimensional Stochastic Processes.</em></li>
         </ul>
       </section>
 
@@ -124,7 +135,7 @@
         <div class="entry-list education-list">
           <article>
             <h3>University of California, Merced</h3>
-            <p>Ph.D. in Applied Mathematics, expected May 2027 &middot; GPA: 4.00/4.00</p>
+            <p>Ph.D. in Applied Mathematics &middot; Aug. 2021–expected May 2027 &middot; GPA: 4.00/4.00</p>
             <p class="note">Selected coursework: Scientific Computing and Deep Learning.</p>
           </article>
           <article>
@@ -137,12 +148,14 @@
           </article>
           <article>
             <h3>Applied Bioinformatics, UC San Diego Extended Studies</h3>
-            <p>Certificate expected 2026. Completed: Bioinformatics Fundamentals (A) and Genomic Sequencing Technologies (A+).</p>
-            <p class="note">Coursework in progress: Processing Actionable Data in Genomics and Modern-Omics: Technologies and Applications.</p>
+            <p>Specialized Certificate in Applied Bioinformatics, expected 2026.</p>
+            <p>Completed: Bioinformatics Fundamentals (BIOL-40236; A) and Genomic Sequencing Technologies (BIOL-40237; A+).</p>
+            <p class="note">In progress: Processing Actionable Data in Genomics (BIOL-40327) and Modern-Omics: Technologies and Applications (BIOL-40374).</p>
           </article>
           <article>
             <h3>Harvard Medical School HMX</h3>
-            <p>Cancer Genomics and Precision Oncology: The Genetic Basis of Cancer and Its Treatment, completed July–October 2026.</p>
+            <p>Cancer Genomics and Precision Oncology: The Genetic Basis of Cancer and Its Treatment.</p>
+            <p class="note">Completed &middot; July–October 2026.</p>
           </article>
         </div>
       </section>
@@ -150,14 +163,14 @@
       <section aria-labelledby="honors-heading">
         <h2 id="honors-heading">Selected Honors &amp; Awards</h2>
         <ul class="dated-list">
-          <li><time datetime="2026">Fall 2026</time><span>SIAM Travel Award — registration waiver and $650</span></li>
-          <li><time datetime="2026">Fall 2026</time><span>UC Merced Graduate Division Travel Fellowship — $1,500</span></li>
-          <li><time datetime="2026">2026</time><span>SIAM NCC26 Conference Travel Award — $100</span></li>
-          <li><time datetime="2025">2025</time><span>SIAM NCC25 Conference Travel Award — $500</span></li>
-          <li><time datetime="2024-10">Oct. 2024</time><span>SIAM MDS24 Broader Engagement Program Fellowship — fully funded participation</span></li>
-          <li><time datetime="2024-08">Aug. 2024</time><span>Best Poster Presentation Award, UC Merced Applied Mathematics Research Retreat</span></li>
-          <li><time datetime="2024">Summer 2024</time><span>UC Merced Graduate Division Travel Fellowship — $1,500</span></li>
-          <li><time datetime="2023">Summer 2023</time><span>UC Merced Applied Mathematics Summer Research Fellowship — $8,250</span></li>
+          <li><time datetime="2026">Fall 2026</time><span>SIAM Travel Award &middot; Registration waiver and $650</span></li>
+          <li><time datetime="2026">Fall 2026</time><span>UC Merced Graduate Division Travel Fellowship &middot; $1,500</span></li>
+          <li><time datetime="2026">2026</time><span>NCC26 Conference Travel Award &middot; $100</span></li>
+          <li><time datetime="2025">2025</time><span>NCC25 Conference Travel Award &middot; $500</span></li>
+          <li><time datetime="2024">2024</time><span>SIAM MDS24 Broader Engagement Program Fellowship &middot; Fully funded participation</span></li>
+          <li><time datetime="2024">2024</time><span>Best Poster Presentation, UC Merced Applied Mathematics Research Retreat</span></li>
+          <li><time datetime="2024">Summer 2024</time><span>UC Merced Graduate Division Travel Fellowship &middot; $1,500</span></li>
+          <li><time datetime="2023">Summer 2023</time><span>UC Merced Applied Mathematics Summer Research Fellowship &middot; $8,250</span></li>
         </ul>
       </section>
 
@@ -176,10 +189,41 @@
           </article>
         </div>
       </section>
+
+      <section aria-labelledby="pedagogy-heading">
+        <h2 id="pedagogy-heading">Pedagogical Training and Certificates</h2>
+        <ul class="dated-list">
+          <li><time datetime="2024">Spring 2024</time><span>Advanced Pedagogy, UC Merced &middot; Certificate of Completion</span></li>
+          <li><time datetime="2023">Fall 2023</time><span>Principles of Pedagogy, UC Merced &middot; Certificate of Completion</span></li>
+          <li><time datetime="2021">Fall 2021</time><span>Teaching and Learning in the Sciences (MATH 201), UC Merced</span></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Skills</h2>
+        <div class="entry-list education-list">
+          <article>
+            <h3>Programming</h3>
+            <p>Python, C++, MATLAB, Mathematica, R, SQL, and Linux shell scripting.</p>
+          </article>
+          <article>
+            <h3>High-performance computing</h3>
+            <p>MPI and the Pinnacles HPC cluster at UC Merced.</p>
+          </article>
+          <article>
+            <h3>Scientific computing &amp; machine learning</h3>
+            <p>PyTorch, NumPy, pandas, SciPy, scikit-learn, Matplotlib, Seaborn, numerical methods, and recurrent neural networks.</p>
+          </article>
+          <article>
+            <h3>Tools &amp; environments</h3>
+            <p>Git, Docker, Jupyter, VS Code, PyCharm, and LaTeX.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
     <footer>
-      <p>Last updated November 2026 &middot; <a href="#top">Back to top</a></p>
+      <p>Last updated November 2026 &middot; <a href="assets/Zihan_Xu_CV.pdf">Full CV (PDF)</a> &middot; <a href="#top">Back to top</a></p>
     </footer>
   </body>
 </html>
